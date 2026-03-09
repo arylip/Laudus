@@ -1,0 +1,1676 @@
+[
+  {
+    "accountId": 273,
+    "accountNumber": "111005",
+    "accountName": "Banco BCI - 10160175",
+    "debit": 75761508565.0,
+    "credit": 75763774671.0,
+    "debitBalance": 0.0,
+    "creditBalance": 2266106.0
+  },
+  {
+    "accountId": 274,
+    "accountNumber": "111007",
+    "accountName": "Banco Edwards - 01-62-338082",
+    "debit": 476366401.0,
+    "credit": 468354055.0,
+    "debitBalance": 8012346.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 579,
+    "accountNumber": "111009",
+    "accountName": "Banco Santander 63188824",
+    "debit": 789547877.0,
+    "credit": 759747575.0,
+    "debitBalance": 29800302.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 275,
+    "accountNumber": "111011",
+    "accountName": "Banco BCI 18565743 - US$",
+    "debit": 9089955681.0,
+    "credit": 9103821299.0,
+    "debitBalance": 0.0,
+    "creditBalance": 13865618.0
+  },
+  {
+    "accountId": 780,
+    "accountNumber": "111015",
+    "accountName": "Banco BCI 110014172 - US$ Miami",
+    "debit": 667282700.0,
+    "credit": 70347135.0,
+    "debitBalance": 596935565.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 816,
+    "accountNumber": "111016",
+    "accountName": "Banco City N. Bank - 30000771265",
+    "debit": 111769400.0,
+    "credit": 0.0,
+    "debitBalance": 111769400.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 782,
+    "accountNumber": "111017",
+    "accountName": "Banco Julius Baer 0313.3171",
+    "debit": 1220891331.0,
+    "credit": 784766379.0,
+    "debitBalance": 436124952.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 581,
+    "accountNumber": "113001",
+    "accountName": "FM BCI - Alto Patrimonio",
+    "debit": 18290579364.0,
+    "credit": 3640622069.0,
+    "debitBalance": 14649957295.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 801,
+    "accountNumber": "113002",
+    "accountName": "FM BCI - Competitivo serie AP 0",
+    "debit": 6330000000.0,
+    "credit": 6356249410.0,
+    "debitBalance": 0.0,
+    "creditBalance": 26249410.0
+  },
+  {
+    "accountId": 582,
+    "accountNumber": "113003",
+    "accountName": "FM BCI - Express Serie Clásica",
+    "debit": 644659645.0,
+    "credit": 425131299.0,
+    "debitBalance": 219528346.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 797,
+    "accountNumber": "113004",
+    "accountName": "FM BCI - Competitivo serie class 0",
+    "debit": 810000000.0,
+    "credit": 1011998990.0,
+    "debitBalance": 0.0,
+    "creditBalance": 201998990.0
+  },
+  {
+    "accountId": 798,
+    "accountNumber": "113005",
+    "accountName": "FM BCI - Real State LMV III",
+    "debit": 61786944.0,
+    "credit": 61786944.0,
+    "debitBalance": 0.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 583,
+    "accountNumber": "113011",
+    "accountName": "MBI - Secuencia 0",
+    "debit": 14820737379.0,
+    "credit": 0.0,
+    "debitBalance": 14820737379.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 584,
+    "accountNumber": "113013",
+    "accountName": "MBI - Secuencia 2",
+    "debit": 13412498011.0,
+    "credit": 0.0,
+    "debitBalance": 13412498011.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 808,
+    "accountNumber": "113014",
+    "accountName": "Tektonica Diseño Limitada",
+    "debit": 165140954.0,
+    "credit": 165140954.0,
+    "debitBalance": 0.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 786,
+    "accountNumber": "113015",
+    "accountName": "Inversión W&M",
+    "debit": 15000000.0,
+    "credit": 0.0,
+    "debitBalance": 15000000.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 800,
+    "accountNumber": "113016",
+    "accountName": "Tecnion Internacional",
+    "debit": 2196910012.0,
+    "credit": 0.0,
+    "debitBalance": 2196910012.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 787,
+    "accountNumber": "113017",
+    "accountName": "Tecnión LLC",
+    "debit": 313246780.0,
+    "credit": 273592241.0,
+    "debitBalance": 39654539.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 814,
+    "accountNumber": "113018",
+    "accountName": "Inv. Tecnion Limitada",
+    "debit": 0.0,
+    "credit": 2603172842.0,
+    "debitBalance": 0.0,
+    "creditBalance": 2603172842.0
+  },
+  {
+    "accountId": 790,
+    "accountNumber": "113019",
+    "accountName": "Inversión en Hemanext",
+    "debit": 435145000.0,
+    "credit": 0.0,
+    "debitBalance": 435145000.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 812,
+    "accountNumber": "113020",
+    "accountName": "FIP Desarrollo Inmobiliario I",
+    "debit": 83494065.0,
+    "credit": 83494065.0,
+    "debitBalance": 0.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 791,
+    "accountNumber": "113021",
+    "accountName": "Tauro Limited Partnership",
+    "debit": 6208845012.0,
+    "credit": 0.0,
+    "debitBalance": 6208845012.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 811,
+    "accountNumber": "113022",
+    "accountName": "Inmobiliarias Refy SpA",
+    "debit": 225000000.0,
+    "credit": 225000000.0,
+    "debitBalance": 0.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 793,
+    "accountNumber": "113031",
+    "accountName": "Traspaso a Fondo Común",
+    "debit": 2507301218.0,
+    "credit": 225000000.0,
+    "debitBalance": 2282301218.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 277,
+    "accountNumber": "115001",
+    "accountName": "Cuentas Corrientes del Personal",
+    "debit": 42983196.0,
+    "credit": 35690226.0,
+    "debitBalance": 7292970.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 779,
+    "accountNumber": "115005",
+    "accountName": "Fondos por Rendir",
+    "debit": 14385913.0,
+    "credit": 14385913.0,
+    "debitBalance": 0.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 794,
+    "accountNumber": "115015",
+    "accountName": "Inmobiliaria Inv. Pirihueico SPA",
+    "debit": 157190085.0,
+    "credit": 157190085.0,
+    "debitBalance": 0.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 803,
+    "accountNumber": "115016",
+    "accountName": "Inversiones Nuevo Ciclo",
+    "debit": 2273367731.0,
+    "credit": 0.0,
+    "debitBalance": 2273367731.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 810,
+    "accountNumber": "115017",
+    "accountName": "Grupo Gastronómico S.A.",
+    "debit": 135000000.0,
+    "credit": 135000000.0,
+    "debitBalance": 0.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 802,
+    "accountNumber": "115018",
+    "accountName": "Tierra y Huertos SpA",
+    "debit": 126253205.0,
+    "credit": 126253205.0,
+    "debitBalance": 0.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 281,
+    "accountNumber": "115019",
+    "accountName": "Deudores Varios",
+    "debit": 2392017473.0,
+    "credit": 205021848.0,
+    "debitBalance": 2186995625.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 287,
+    "accountNumber": "115099",
+    "accountName": "Control y Liquidación",
+    "debit": 1352198387.0,
+    "credit": 1178747327.0,
+    "debitBalance": 173451060.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 289,
+    "accountNumber": "211005",
+    "accountName": "Apertura",
+    "debit": 0.0,
+    "credit": 349482802.0,
+    "debitBalance": 0.0,
+    "creditBalance": 349482802.0
+  },
+  {
+    "accountId": 232,
+    "accountNumber": "310003",
+    "accountName": "Sueldo Tecnión",
+    "debit": 0.0,
+    "credit": 187304251.0,
+    "debitBalance": 0.0,
+    "creditBalance": 187304251.0
+  },
+  {
+    "accountId": 290,
+    "accountNumber": "310005",
+    "accountName": "Sueldo FC - Complemento",
+    "debit": 17170472.0,
+    "credit": 445852360.0,
+    "debitBalance": 0.0,
+    "creditBalance": 428681888.0
+  },
+  {
+    "accountId": 585,
+    "accountNumber": "310006",
+    "accountName": "Retiros Fondo Común",
+    "debit": 0.0,
+    "credit": 25000000.0,
+    "debitBalance": 0.0,
+    "creditBalance": 25000000.0
+  },
+  {
+    "accountId": 291,
+    "accountNumber": "310009",
+    "accountName": "Dividendos / Retiros",
+    "debit": 0.0,
+    "credit": 715285.0,
+    "debitBalance": 0.0,
+    "creditBalance": 715285.0
+  },
+  {
+    "accountId": 783,
+    "accountNumber": "310010",
+    "accountName": "Latinoamericana S.A.",
+    "debit": 141200000.0,
+    "credit": 141200000.0,
+    "debitBalance": 0.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 586,
+    "accountNumber": "310011",
+    "accountName": "Retiros Indumotora",
+    "debit": 0.0,
+    "credit": 25269643269.0,
+    "debitBalance": 0.0,
+    "creditBalance": 25269643269.0
+  },
+  {
+    "accountId": 587,
+    "accountNumber": "310013",
+    "accountName": "Retiros Tecnión",
+    "debit": 0.0,
+    "credit": 12203820337.0,
+    "debitBalance": 0.0,
+    "creditBalance": 12203820337.0
+  },
+  {
+    "accountId": 588,
+    "accountNumber": "310015",
+    "accountName": "Retiros Pléyades",
+    "debit": 0.0,
+    "credit": 8876905.0,
+    "debitBalance": 0.0,
+    "creditBalance": 8876905.0
+  },
+  {
+    "accountId": 792,
+    "accountNumber": "310016",
+    "accountName": "Retiros Inv. Nuevo Ciclo",
+    "debit": 32160000.0,
+    "credit": 5963212205.0,
+    "debitBalance": 0.0,
+    "creditBalance": 5931052205.0
+  },
+  {
+    "accountId": 799,
+    "accountNumber": "310018",
+    "accountName": "Retiros Inmobiliaria España",
+    "debit": 0.0,
+    "credit": 9046724895.0,
+    "debitBalance": 0.0,
+    "creditBalance": 9046724895.0
+  },
+  {
+    "accountId": 590,
+    "accountNumber": "310019",
+    "accountName": "Retiros Inmobiliaria Metropolitana",
+    "debit": 0.0,
+    "credit": 409716257.0,
+    "debitBalance": 0.0,
+    "creditBalance": 409716257.0
+  },
+  {
+    "accountId": 591,
+    "accountNumber": "310021",
+    "accountName": "Directorio IP-Chile",
+    "debit": 0.0,
+    "credit": 88694959.0,
+    "debitBalance": 0.0,
+    "creditBalance": 88694959.0
+  },
+  {
+    "accountId": 781,
+    "accountNumber": "310022",
+    "accountName": "Directorio Indumotora One",
+    "debit": 0.0,
+    "credit": 372921255.0,
+    "debitBalance": 0.0,
+    "creditBalance": 372921255.0
+  },
+  {
+    "accountId": 788,
+    "accountNumber": "310023",
+    "accountName": "Kia Chile SpA",
+    "debit": 0.0,
+    "credit": 380160000.0,
+    "debitBalance": 0.0,
+    "creditBalance": 380160000.0
+  },
+  {
+    "accountId": 789,
+    "accountNumber": "310024",
+    "accountName": "Hyundai Chile SpA",
+    "debit": 0.0,
+    "credit": 95040000.0,
+    "debitBalance": 0.0,
+    "creditBalance": 95040000.0
+  },
+  {
+    "accountId": 593,
+    "accountNumber": "310027",
+    "accountName": "MBI",
+    "debit": 0.0,
+    "credit": 4766939011.0,
+    "debitBalance": 0.0,
+    "creditBalance": 4766939011.0
+  },
+  {
+    "accountId": 594,
+    "accountNumber": "310029",
+    "accountName": "JB",
+    "debit": 0.0,
+    "credit": 3258724566.0,
+    "debitBalance": 0.0,
+    "creditBalance": 3258724566.0
+  },
+  {
+    "accountId": 595,
+    "accountNumber": "310035",
+    "accountName": "Devolución Oficina - Tecnión",
+    "debit": 0.0,
+    "credit": 387007371.0,
+    "debitBalance": 0.0,
+    "creditBalance": 387007371.0
+  },
+  {
+    "accountId": 596,
+    "accountNumber": "310037",
+    "accountName": "Devolución Gerencia - 50%",
+    "debit": 0.0,
+    "credit": 20165202.0,
+    "debitBalance": 0.0,
+    "creditBalance": 20165202.0
+  },
+  {
+    "accountId": 597,
+    "accountNumber": "310039",
+    "accountName": "Devolución Gastos Reñaca",
+    "debit": 1007166.0,
+    "credit": 1007166.0,
+    "debitBalance": 0.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 598,
+    "accountNumber": "310041",
+    "accountName": "Devolución Internet",
+    "debit": 0.0,
+    "credit": 33966.0,
+    "debitBalance": 0.0,
+    "creditBalance": 33966.0
+  },
+  {
+    "accountId": 599,
+    "accountNumber": "310043",
+    "accountName": "Devolución Isapre",
+    "debit": 0.0,
+    "credit": 12007420.0,
+    "debitBalance": 0.0,
+    "creditBalance": 12007420.0
+  },
+  {
+    "accountId": 600,
+    "accountNumber": "310045",
+    "accountName": "Jhonny Guerra",
+    "debit": 0.0,
+    "credit": 7350000.0,
+    "debitBalance": 0.0,
+    "creditBalance": 7350000.0
+  },
+  {
+    "accountId": 601,
+    "accountNumber": "310047",
+    "accountName": "Jhonny Guerra (hijo)",
+    "debit": 0.0,
+    "credit": 400000.0,
+    "debitBalance": 0.0,
+    "creditBalance": 400000.0
+  },
+  {
+    "accountId": 602,
+    "accountNumber": "310049",
+    "accountName": "Devolución Seguros",
+    "debit": 0.0,
+    "credit": 19218797.0,
+    "debitBalance": 0.0,
+    "creditBalance": 19218797.0
+  },
+  {
+    "accountId": 785,
+    "accountNumber": "310059",
+    "accountName": "Venta Acciones Perla",
+    "debit": 0.0,
+    "credit": 273540000.0,
+    "debitBalance": 0.0,
+    "creditBalance": 273540000.0
+  },
+  {
+    "accountId": 362,
+    "accountNumber": "310091",
+    "accountName": "Venta de Activos",
+    "debit": 50000000.0,
+    "credit": 410575854.0,
+    "debitBalance": 0.0,
+    "creditBalance": 360575854.0
+  },
+  {
+    "accountId": 813,
+    "accountNumber": "310095",
+    "accountName": "Ingresos por Inversiones",
+    "debit": 0.0,
+    "credit": 107775667.0,
+    "debitBalance": 0.0,
+    "creditBalance": 107775667.0
+  },
+  {
+    "accountId": 292,
+    "accountNumber": "310099",
+    "accountName": "Otros Ingresos",
+    "debit": 68745696.0,
+    "credit": 758051172.0,
+    "debitBalance": 0.0,
+    "creditBalance": 689305476.0
+  },
+  {
+    "accountId": 294,
+    "accountNumber": "411001",
+    "accountName": "Sueldos, Ropa, Regalías",
+    "debit": 168396690.0,
+    "credit": 164000.0,
+    "debitBalance": 168232690.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 297,
+    "accountNumber": "411005",
+    "accountName": "Luz",
+    "debit": 223991.0,
+    "credit": 0.0,
+    "debitBalance": 223991.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 603,
+    "accountNumber": "411009",
+    "accountName": "TV Cable / Internet",
+    "debit": 280205.0,
+    "credit": 0.0,
+    "debitBalance": 280205.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 606,
+    "accountNumber": "411015",
+    "accountName": "Gas",
+    "debit": 869987.0,
+    "credit": 0.0,
+    "debitBalance": 869987.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 607,
+    "accountNumber": "411037",
+    "accountName": "Movilización / Viajes / Choferes",
+    "debit": 5883516.0,
+    "credit": 0.0,
+    "debitBalance": 5883516.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 608,
+    "accountNumber": "411043",
+    "accountName": "Mantención Vehículos / Seguros",
+    "debit": 57157929.0,
+    "credit": 0.0,
+    "debitBalance": 57157929.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 609,
+    "accountNumber": "411049",
+    "accountName": "Compras Casa (efectivo)",
+    "debit": 15155596.0,
+    "credit": 0.0,
+    "debitBalance": 15155596.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 610,
+    "accountNumber": "411051",
+    "accountName": "Mantención Piscina",
+    "debit": 5371992.0,
+    "credit": 0.0,
+    "debitBalance": 5371992.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 611,
+    "accountNumber": "411053",
+    "accountName": "Mantención Jardin, Bonsai",
+    "debit": 11554790.0,
+    "credit": 0.0,
+    "debitBalance": 11554790.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 612,
+    "accountNumber": "411055",
+    "accountName": "Manención Aire / Calefacción",
+    "debit": 5401856.0,
+    "credit": 0.0,
+    "debitBalance": 5401856.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 614,
+    "accountNumber": "411065",
+    "accountName": "Mantención General Instalaciones",
+    "debit": 37997547.0,
+    "credit": 0.0,
+    "debitBalance": 37997547.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 615,
+    "accountNumber": "411067",
+    "accountName": "Gastos Comunes",
+    "debit": 142154166.0,
+    "credit": 0.0,
+    "debitBalance": 142154166.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 616,
+    "accountNumber": "411069",
+    "accountName": "Contribuciones",
+    "debit": 91154548.0,
+    "credit": 0.0,
+    "debitBalance": 91154548.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 617,
+    "accountNumber": "411071",
+    "accountName": "Seguros Propiedad",
+    "debit": 28258586.0,
+    "credit": 0.0,
+    "debitBalance": 28258586.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 618,
+    "accountNumber": "411090",
+    "accountName": "Compra de Activos / Equipamiento",
+    "debit": 259933565.0,
+    "credit": 0.0,
+    "debitBalance": 259933565.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 619,
+    "accountNumber": "411091",
+    "accountName": "Compra de Vehículos",
+    "debit": 44743827.0,
+    "credit": 0.0,
+    "debitBalance": 44743827.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 575,
+    "accountNumber": "413001",
+    "accountName": "Sueldos, Ropa, Regalias",
+    "debit": 304321239.0,
+    "credit": 151011.0,
+    "debitBalance": 304170228.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 577,
+    "accountNumber": "413005",
+    "accountName": "Luz",
+    "debit": 60728496.0,
+    "credit": 0.0,
+    "debitBalance": 60728496.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 578,
+    "accountNumber": "413007",
+    "accountName": "Teléfono, Comunicaciones",
+    "debit": 33197.0,
+    "credit": 0.0,
+    "debitBalance": 33197.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 620,
+    "accountNumber": "413009",
+    "accountName": "TV Cable / Internet",
+    "debit": 1697100.0,
+    "credit": 525000.0,
+    "debitBalance": 1172100.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 621,
+    "accountNumber": "413013",
+    "accountName": "Agua",
+    "debit": 3628660.0,
+    "credit": 0.0,
+    "debitBalance": 3628660.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 622,
+    "accountNumber": "413015",
+    "accountName": "Gas",
+    "debit": 21525259.0,
+    "credit": 0.0,
+    "debitBalance": 21525259.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 623,
+    "accountNumber": "413017",
+    "accountName": "Petróleo",
+    "debit": 31100888.0,
+    "credit": 0.0,
+    "debitBalance": 31100888.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 624,
+    "accountNumber": "413037",
+    "accountName": "Movilización / Viajes / Choferes",
+    "debit": 3717069.0,
+    "credit": 0.0,
+    "debitBalance": 3717069.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 625,
+    "accountNumber": "413043",
+    "accountName": "Mantención Vehículos, Motos Tierra, Seguros",
+    "debit": 33849141.0,
+    "credit": 0.0,
+    "debitBalance": 33849141.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 626,
+    "accountNumber": "413044",
+    "accountName": "Combustible Vehículos /",
+    "debit": 10322491.0,
+    "credit": 0.0,
+    "debitBalance": 10322491.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 627,
+    "accountNumber": "413045",
+    "accountName": "Mantención Lanchas, Motos de Agua, Seguros",
+    "debit": 41512835.0,
+    "credit": 0.0,
+    "debitBalance": 41512835.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 628,
+    "accountNumber": "413049",
+    "accountName": "Compras Casa (efectivo)",
+    "debit": 72225400.0,
+    "credit": 40000.0,
+    "debitBalance": 72185400.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 629,
+    "accountNumber": "413051",
+    "accountName": "Mantención Piscina",
+    "debit": 100000.0,
+    "credit": 0.0,
+    "debitBalance": 100000.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 630,
+    "accountNumber": "413053",
+    "accountName": "Mantención Jardin, Tractor",
+    "debit": 7485109.0,
+    "credit": 0.0,
+    "debitBalance": 7485109.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 631,
+    "accountNumber": "413055",
+    "accountName": "Mantención Aire, Calefacción",
+    "debit": 34933085.0,
+    "credit": 10000.0,
+    "debitBalance": 34923085.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 632,
+    "accountNumber": "413057",
+    "accountName": "Mantención Eléctrica",
+    "debit": 4548937.0,
+    "credit": 0.0,
+    "debitBalance": 4548937.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 633,
+    "accountNumber": "413059",
+    "accountName": "Fumigaciones / Desratización",
+    "debit": 8145151.0,
+    "credit": 0.0,
+    "debitBalance": 8145151.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 634,
+    "accountNumber": "413063",
+    "accountName": "Mantención Muelle",
+    "debit": 7606477.0,
+    "credit": 0.0,
+    "debitBalance": 7606477.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 635,
+    "accountNumber": "413065",
+    "accountName": "Mantención General Instalaciones",
+    "debit": 44151028.0,
+    "credit": 150000.0,
+    "debitBalance": 44001028.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 636,
+    "accountNumber": "413071",
+    "accountName": "Seguros Propiedad",
+    "debit": 34859683.0,
+    "credit": 0.0,
+    "debitBalance": 34859683.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 637,
+    "accountNumber": "413090",
+    "accountName": "Compra de Activos / Equipamiento",
+    "debit": 79223418.0,
+    "credit": 0.0,
+    "debitBalance": 79223418.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 638,
+    "accountNumber": "413091",
+    "accountName": "Compra Vehículos",
+    "debit": 44568660.0,
+    "credit": 0.0,
+    "debitBalance": 44568660.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 639,
+    "accountNumber": "413099",
+    "accountName": "Otros Gastos",
+    "debit": 595321.0,
+    "credit": 0.0,
+    "debitBalance": 595321.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 640,
+    "accountNumber": "413900",
+    "accountName": "Obras de Infraestructura: MB",
+    "debit": 172905621.0,
+    "credit": 0.0,
+    "debitBalance": 172905621.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 307,
+    "accountNumber": "415065",
+    "accountName": "Mantención General Instalaciones",
+    "debit": 142521976.0,
+    "credit": 0.0,
+    "debitBalance": 142521976.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 820,
+    "accountNumber": "415067",
+    "accountName": "Gastos comunes USA",
+    "debit": 21876061.0,
+    "credit": 0.0,
+    "debitBalance": 21876061.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 819,
+    "accountNumber": "415071",
+    "accountName": "Seguros propiedad",
+    "debit": 9160428.0,
+    "credit": 0.0,
+    "debitBalance": 9160428.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 641,
+    "accountNumber": "430001",
+    "accountName": "Efectivo",
+    "debit": 199409572.0,
+    "credit": 0.0,
+    "debitBalance": 199409572.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 643,
+    "accountNumber": "430003",
+    "accountName": "Gastos Bancarios",
+    "debit": 5024609.0,
+    "credit": 0.0,
+    "debitBalance": 5024609.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 644,
+    "accountNumber": "430005",
+    "accountName": "T/C: 1027 - Visa Infinity - $",
+    "debit": 496268627.0,
+    "credit": 3271438.0,
+    "debitBalance": 492997189.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 645,
+    "accountNumber": "430006",
+    "accountName": "T/C: 1027 - Visa Infinity - US$",
+    "debit": 436396582.0,
+    "credit": 0.0,
+    "debitBalance": 436396582.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 646,
+    "accountNumber": "430007",
+    "accountName": "T/C: 8996 - Mastercard Lanpass - $",
+    "debit": 222710455.0,
+    "credit": 7433646.0,
+    "debitBalance": 215276809.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 647,
+    "accountNumber": "430008",
+    "accountName": "T/C: 8996 - Mastercard Lanpass - US$",
+    "debit": 181155941.0,
+    "credit": 0.0,
+    "debitBalance": 181155941.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 648,
+    "accountNumber": "430009",
+    "accountName": "T/C: 0858 - Visa Latanpass - $",
+    "debit": 41056744.0,
+    "credit": 0.0,
+    "debitBalance": 41056744.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 649,
+    "accountNumber": "430010",
+    "accountName": "T/C: 0858 - Visa Latanpass - US$",
+    "debit": 13333003.0,
+    "credit": 0.0,
+    "debitBalance": 13333003.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 650,
+    "accountNumber": "430011",
+    "accountName": "T/C: 8083 - American Express",
+    "debit": 1448405.0,
+    "credit": 0.0,
+    "debitBalance": 1448405.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 651,
+    "accountNumber": "430017",
+    "accountName": "T/C: Varias EAG",
+    "debit": 3521720.0,
+    "credit": 0.0,
+    "debitBalance": 3521720.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 652,
+    "accountNumber": "430019",
+    "accountName": "T/C: Raquel Ventura",
+    "debit": 169622579.0,
+    "credit": 0.0,
+    "debitBalance": 169622579.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 653,
+    "accountNumber": "430021",
+    "accountName": "Sra. Raquel Ventura",
+    "debit": 561734907.0,
+    "credit": 2187849.0,
+    "debitBalance": 559547058.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 654,
+    "accountNumber": "430023",
+    "accountName": "Sra. Jacqueline Deutsch",
+    "debit": 344479008.0,
+    "credit": 0.0,
+    "debitBalance": 344479008.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 818,
+    "accountNumber": "430024",
+    "accountName": "Sra. Patricia Deutsch",
+    "debit": 17000000.0,
+    "credit": 0.0,
+    "debitBalance": 17000000.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 784,
+    "accountNumber": "430033",
+    "accountName": "Gloria Jimenez",
+    "debit": 11000000.0,
+    "credit": 0.0,
+    "debitBalance": 11000000.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 659,
+    "accountNumber": "430051",
+    "accountName": "Remedios",
+    "debit": 19026919.0,
+    "credit": 152142.0,
+    "debitBalance": 18874777.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 660,
+    "accountNumber": "430053",
+    "accountName": "Clínicas / Bonos / Médicos / Exámenes",
+    "debit": 40625887.0,
+    "credit": 177890.0,
+    "debitBalance": 40447997.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 661,
+    "accountNumber": "430055",
+    "accountName": "Cotización Isapre",
+    "debit": 22276208.0,
+    "credit": 0.0,
+    "debitBalance": 22276208.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 662,
+    "accountNumber": "430071",
+    "accountName": "Gastos Legales, Notaría",
+    "debit": 26858648.0,
+    "credit": 5000.0,
+    "debitBalance": 26853648.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 663,
+    "accountNumber": "430073",
+    "accountName": "Impuesto Renta",
+    "debit": 2280010536.0,
+    "credit": 1646834.0,
+    "debitBalance": 2278363702.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 664,
+    "accountNumber": "430081",
+    "accountName": "Keren Hayesod",
+    "debit": 4060000.0,
+    "credit": 0.0,
+    "debitBalance": 4060000.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 665,
+    "accountNumber": "430083",
+    "accountName": "WIZO",
+    "debit": 114000.0,
+    "credit": 0.0,
+    "debitBalance": 114000.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 667,
+    "accountNumber": "430090",
+    "accountName": "Remates, Compras",
+    "debit": 614004.0,
+    "credit": 0.0,
+    "debitBalance": 614004.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 668,
+    "accountNumber": "430091",
+    "accountName": "Regalos de Matrimonio, Otros",
+    "debit": 65225503.0,
+    "credit": 0.0,
+    "debitBalance": 65225503.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 817,
+    "accountNumber": "430092",
+    "accountName": "Donaciones",
+    "debit": 6000000.0,
+    "credit": 0.0,
+    "debitBalance": 6000000.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 669,
+    "accountNumber": "430099",
+    "accountName": "Otros Gastos Personales",
+    "debit": 321130452.0,
+    "credit": 84685.0,
+    "debitBalance": 321045767.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 354,
+    "accountNumber": "610005",
+    "accountName": "Banco BCI 28977581 Jocelyn",
+    "debit": 3900322720.0,
+    "credit": 3879149500.0,
+    "debitBalance": 21173220.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 805,
+    "accountNumber": "610006",
+    "accountName": "Banco BCI USD 19650540 Jocelyn",
+    "debit": 1351266379.0,
+    "credit": 1350266379.0,
+    "debitBalance": 1000000.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 678,
+    "accountNumber": "610021",
+    "accountName": "FM BCI - Dólar Cash",
+    "debit": 2647766379.0,
+    "credit": 784766379.0,
+    "debitBalance": 1863000000.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 679,
+    "accountNumber": "610022",
+    "accountName": "FM BCI - Express Serie Clásica",
+    "debit": 784766379.0,
+    "credit": 0.0,
+    "debitBalance": 784766379.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 683,
+    "accountNumber": "610999",
+    "accountName": "Control y Liquidación",
+    "debit": 27383674.0,
+    "credit": 27381989.0,
+    "debitBalance": 1685.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 356,
+    "accountNumber": "613001",
+    "accountName": "Cuentas Corrientes del Personal",
+    "debit": 0.0,
+    "credit": 200000.0,
+    "debitBalance": 0.0,
+    "creditBalance": 200000.0
+  },
+  {
+    "accountId": 358,
+    "accountNumber": "613005",
+    "accountName": "Fondos por Rendir",
+    "debit": 1395000.0,
+    "credit": 1395000.0,
+    "debitBalance": 0.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 360,
+    "accountNumber": "613019",
+    "accountName": "Deudores Varios",
+    "debit": 143664366.0,
+    "credit": 138000000.0,
+    "debitBalance": 5664366.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 688,
+    "accountNumber": "670011",
+    "accountName": "Retiros Tecnión",
+    "debit": 0.0,
+    "credit": 2256790057.0,
+    "debitBalance": 0.0,
+    "creditBalance": 2256790057.0
+  },
+  {
+    "accountId": 689,
+    "accountNumber": "670013",
+    "accountName": "Retiros Pléyades",
+    "debit": 0.0,
+    "credit": 91515.0,
+    "debitBalance": 0.0,
+    "creditBalance": 91515.0
+  },
+  {
+    "accountId": 691,
+    "accountNumber": "670023",
+    "accountName": "MBI",
+    "debit": 0.0,
+    "credit": 9725464.0,
+    "debitBalance": 0.0,
+    "creditBalance": 9725464.0
+  },
+  {
+    "accountId": 693,
+    "accountNumber": "670099",
+    "accountName": "Otros Ingresos",
+    "debit": 0.0,
+    "credit": 3494270.0,
+    "debitBalance": 0.0,
+    "creditBalance": 3494270.0
+  },
+  {
+    "accountId": 695,
+    "accountNumber": "690001",
+    "accountName": "Retiros del mes",
+    "debit": 127000000.0,
+    "credit": 0.0,
+    "debitBalance": 127000000.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 696,
+    "accountNumber": "690003",
+    "accountName": "Gastos Bancarios",
+    "debit": 1937690.0,
+    "credit": 0.0,
+    "debitBalance": 1937690.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 698,
+    "accountNumber": "690073",
+    "accountName": "Impuesto Renta",
+    "debit": 36844080.0,
+    "credit": 0.0,
+    "debitBalance": 36844080.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 699,
+    "accountNumber": "690091",
+    "accountName": "Compra Activos",
+    "debit": 3975119.0,
+    "credit": 0.0,
+    "debitBalance": 3975119.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 700,
+    "accountNumber": "690099",
+    "accountName": "Otros Gastos Personales Jocelyn",
+    "debit": 41709002.0,
+    "credit": 40848579.0,
+    "debitBalance": 860423.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 703,
+    "accountNumber": "710005",
+    "accountName": "Banco BCI 28981600 - Jeannette",
+    "debit": 3003949041.0,
+    "credit": 2953431046.0,
+    "debitBalance": 50517995.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 806,
+    "accountNumber": "710006",
+    "accountName": "Banco BCI USD 19679122 Jeannette",
+    "debit": 566500000.0,
+    "credit": 565500000.0,
+    "debitBalance": 1000000.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 704,
+    "accountNumber": "710021",
+    "accountName": "FM BCI - Alto Patrimonio",
+    "debit": 1863000000.0,
+    "credit": 0.0,
+    "debitBalance": 1863000000.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 713,
+    "accountNumber": "770011",
+    "accountName": "Retiros Tecnión",
+    "debit": 0.0,
+    "credit": 2256790057.0,
+    "debitBalance": 0.0,
+    "creditBalance": 2256790057.0
+  },
+  {
+    "accountId": 714,
+    "accountNumber": "770013",
+    "accountName": "Retiros Pléyades",
+    "debit": 0.0,
+    "credit": 91515.0,
+    "debitBalance": 0.0,
+    "creditBalance": 91515.0
+  },
+  {
+    "accountId": 716,
+    "accountNumber": "770023",
+    "accountName": "MBI",
+    "debit": 0.0,
+    "credit": 11369699.0,
+    "debitBalance": 0.0,
+    "creditBalance": 11369699.0
+  },
+  {
+    "accountId": 718,
+    "accountNumber": "770099",
+    "accountName": "Otros Ingresos - Jeannette",
+    "debit": 0.0,
+    "credit": 3938229.0,
+    "debitBalance": 0.0,
+    "creditBalance": 3938229.0
+  },
+  {
+    "accountId": 720,
+    "accountNumber": "790001",
+    "accountName": "Retiros del Mes",
+    "debit": 127000000.0,
+    "credit": 0.0,
+    "debitBalance": 127000000.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 721,
+    "accountNumber": "790003",
+    "accountName": "Gastos Bancarios",
+    "debit": 218090.0,
+    "credit": 81033.0,
+    "debitBalance": 137057.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 722,
+    "accountNumber": "790051",
+    "accountName": "Enfermera, Gastos Médicos",
+    "debit": 13140000.0,
+    "credit": 0.0,
+    "debitBalance": 13140000.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 725,
+    "accountNumber": "790099",
+    "accountName": "Otros Gastos Personales - Jeannette",
+    "debit": 2477976.0,
+    "credit": 846776.0,
+    "debitBalance": 1631200.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 728,
+    "accountNumber": "810005",
+    "accountName": "Banco BCI 28981618 - Johanna",
+    "debit": 3598097499.0,
+    "credit": 3574791144.0,
+    "debitBalance": 23306355.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 729,
+    "accountNumber": "810021",
+    "accountName": "FM BCI - Alto Patrimonio",
+    "debit": 1863000000.0,
+    "credit": 0.0,
+    "debitBalance": 1863000000.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 733,
+    "accountNumber": "810999",
+    "accountName": "Control y Liquidación - Johanna",
+    "debit": 61036099.0,
+    "credit": 61036099.0,
+    "debitBalance": 0.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 737,
+    "accountNumber": "870011",
+    "accountName": "Retiros  Tecnión",
+    "debit": 0.0,
+    "credit": 2259790057.0,
+    "debitBalance": 0.0,
+    "creditBalance": 2259790057.0
+  },
+  {
+    "accountId": 738,
+    "accountNumber": "870013",
+    "accountName": "Retiros Pléyades",
+    "debit": 0.0,
+    "credit": 91515.0,
+    "debitBalance": 0.0,
+    "creditBalance": 91515.0
+  },
+  {
+    "accountId": 740,
+    "accountNumber": "870023",
+    "accountName": "MBI",
+    "debit": 0.0,
+    "credit": 11830276.0,
+    "debitBalance": 0.0,
+    "creditBalance": 11830276.0
+  },
+  {
+    "accountId": 742,
+    "accountNumber": "870099",
+    "accountName": "Otros Ingresos",
+    "debit": 0.0,
+    "credit": 3951996.0,
+    "debitBalance": 0.0,
+    "creditBalance": 3951996.0
+  },
+  {
+    "accountId": 744,
+    "accountNumber": "890001",
+    "accountName": "Retiros del mes",
+    "debit": 130199910.0,
+    "credit": 0.0,
+    "debitBalance": 130199910.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 745,
+    "accountNumber": "890003",
+    "accountName": "Gastos Bancarios",
+    "debit": 426567.0,
+    "credit": 35705.0,
+    "debitBalance": 390862.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 746,
+    "accountNumber": "890051",
+    "accountName": "Enfermera, Gastos Médicos",
+    "debit": 10350918.0,
+    "credit": 0.0,
+    "debitBalance": 10350918.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 749,
+    "accountNumber": "890099",
+    "accountName": "Otros Gastos Personales - Johanna",
+    "debit": 2318026.0,
+    "credit": 2318026.0,
+    "debitBalance": 0.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 754,
+    "accountNumber": "910005",
+    "accountName": "Banco BCI 28980981 - Jael",
+    "debit": 3787428118.0,
+    "credit": 3760224264.0,
+    "debitBalance": 27203854.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 807,
+    "accountNumber": "910006",
+    "accountName": "Banco BCI USD 19679114 Jael",
+    "debit": 673249662.0,
+    "credit": 672249662.0,
+    "debitBalance": 1000000.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 755,
+    "accountNumber": "910021",
+    "accountName": "FM BCI - Alto Patrimonio",
+    "debit": 1863000000.0,
+    "credit": 0.0,
+    "debitBalance": 1863000000.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 759,
+    "accountNumber": "910099",
+    "accountName": "Control y Liquidación",
+    "debit": 784700712.0,
+    "credit": 164541870.0,
+    "debitBalance": 620158842.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 821,
+    "accountNumber": "970010",
+    "accountName": "Retiros Bank Julius Baer & Co. Ltd Jael",
+    "debit": 0.0,
+    "credit": 380042800.0,
+    "debitBalance": 0.0,
+    "creditBalance": 380042800.0
+  },
+  {
+    "accountId": 764,
+    "accountNumber": "970011",
+    "accountName": "Retiros Tecnión",
+    "debit": 0.0,
+    "credit": 2594974665.0,
+    "debitBalance": 0.0,
+    "creditBalance": 2594974665.0
+  },
+  {
+    "accountId": 767,
+    "accountNumber": "970023",
+    "accountName": "MBI",
+    "debit": 0.0,
+    "credit": 17459327.0,
+    "debitBalance": 0.0,
+    "creditBalance": 17459327.0
+  },
+  {
+    "accountId": 768,
+    "accountNumber": "970051",
+    "accountName": "Devolución Isapre - Jael",
+    "debit": 0.0,
+    "credit": 3647512.0,
+    "debitBalance": 0.0,
+    "creditBalance": 3647512.0
+  },
+  {
+    "accountId": 769,
+    "accountNumber": "970091",
+    "accountName": "Venta de Activos",
+    "debit": 0.0,
+    "credit": 46933071.0,
+    "debitBalance": 0.0,
+    "creditBalance": 46933071.0
+  },
+  {
+    "accountId": 771,
+    "accountNumber": "970099",
+    "accountName": "Otros Ingresos - Jael",
+    "debit": 0.0,
+    "credit": 3982714.0,
+    "debitBalance": 0.0,
+    "creditBalance": 3982714.0
+  },
+  {
+    "accountId": 773,
+    "accountNumber": "990001",
+    "accountName": "Retiros del mes",
+    "debit": 80820000.0,
+    "credit": 0.0,
+    "debitBalance": 80820000.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 774,
+    "accountNumber": "990003",
+    "accountName": "Gastos Bancarios",
+    "debit": 266580.0,
+    "credit": 0.0,
+    "debitBalance": 266580.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 775,
+    "accountNumber": "990051",
+    "accountName": "Isapre, Gastos Médicos",
+    "debit": 17323410.0,
+    "credit": 0.0,
+    "debitBalance": 17323410.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 776,
+    "accountNumber": "990073",
+    "accountName": "Impuesto Renta",
+    "debit": 1894381.0,
+    "credit": 0.0,
+    "debitBalance": 1894381.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 777,
+    "accountNumber": "990091",
+    "accountName": "Compra de Activos",
+    "debit": 42260016.0,
+    "credit": 0.0,
+    "debitBalance": 42260016.0,
+    "creditBalance": 0.0
+  },
+  {
+    "accountId": 778,
+    "accountNumber": "990099",
+    "accountName": "Otros Gastos Personales - Jael",
+    "debit": 179733296.0,
+    "credit": 245393.0,
+    "debitBalance": 179487903.0,
+    "creditBalance": 0.0
+  }
+]
